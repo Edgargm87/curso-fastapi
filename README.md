@@ -8,11 +8,11 @@ El proyecto sigue una **Arquitectura en Capas (Layered Architecture)** para sepa
 
 ```mermaid
 graph TD
-    Client[Cliente (Frontend/Postman)] -->|HTTP Request| API[Capa API (Rutas/Endpoints)]
-    API -->|Valida Datos| Schema[Schemas (Pydantic)]
-    API -->|Llama a| Service[Capa de Servicio (Lógica de Negocio)]
-    Service -->|Usa| Model[Modelos ORM (SQLAlchemy)]
-    Service -->|Consulta| DB[(Base de Datos)]
+    Client["Cliente (Frontend/Postman)"] -->|HTTP Request| API["Capa API (Rutas/Endpoints)"]
+    API -->|Valida Datos| Schema["Schemas (Pydantic)"]
+    API -->|Llama a| Service["Capa de Servicio (Lógica de Negocio)"]
+    Service -->|Usa| Model["Modelos ORM (SQLAlchemy)"]
+    Service -->|Consulta| DB[("Base de Datos")]
 ```
 
 ### Estructura de Directorios
